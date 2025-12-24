@@ -16,21 +16,6 @@ This README is written to be **Zenodo-ready**: it includes installation guidance
 
 ---
 
-## Repository origin
-This project is associated with the following public repository (used as a reference/starting point and/or upstream inspiration):
-
-- `hassanzadehmahdi/Sarcasm-detection-in-social-networks-in-Persian-language` (GitHub)
-
-The upstream repo contains (at minimum) these items:  
-- `parsbert-fine-tune.ipynb`  
-- `ParsBert-deep-network.ipynb`  
-- `Attention_Class.py`  
-- `LICENSE` (MIT) citeturn0search0turn0search2turn0search5
-
-> If your team forked or modified the upstream code, **keep a clear provenance note**: what came from upstream vs. what your team added/changed.
-
----
-
 ## Method overview (high-level)
 Typical flow:
 
@@ -189,18 +174,18 @@ MIT (recommended to keep consistent with the upstream repository). citetur
 Once Zenodo assigns a DOI, replace placeholders below.
 
 ### APA
-> Team Name. (2025). *SarcParsBERT-CRNN: Persian Sarcasm Detection in Social Networks using ParsBERT + CRNN* (Version X.Y.Z) [Software]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Faezeh MohammadZadeh, & Mahdi Hassanzadeh. (2025). SarcParsBERT-CRNN/Source: v1.0.0 (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.18049329
 
 ### BibTeX
 ```bibtex
 @software{sarcparsbertcrnn_2025,
-  author       = {TEAM NAME},
-  title        = {SarcParsBERT-CRNN: Persian Sarcasm Detection in Social Networks using ParsBERT + CRNN},
+  author       = {MohammadZadeh, Faezeh and Hassanzadeh, Mahdi},
+  title        = {SarcParsBERT-CRNN/Source: v1.0.0},
   year         = {2025},
-  version      = {X.Y.Z},
+  version      = {v1.0.0},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.XXXXXXX},
-  url          = {https://doi.org/10.5281/zenodo.XXXXXXX}
+  doi          = {10.5281/zenodo.18049329},
+  url          = {https://doi.org/10.5281/zenodo.18049329}
 }
 ```
 
